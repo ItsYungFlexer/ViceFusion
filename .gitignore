@@ -1,0 +1,9 @@
+out/
+dist/
+*.pdb
+*.obj
+*.exp
+*.lib
+*.user
+.vs/
+review-output/

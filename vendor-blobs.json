@@ -1,0 +1,474 @@
+[
+  {
+    "path": "vendor/kerosene/LICENSE",
+    "sha": "47d4586b8f01e0d9df6e378bcbf61ce963c5cadb"
+  },
+  {
+    "path": "vendor/kerosene/data/locations.txt",
+    "sha": "eb2956f35f77780a0b9305ac49d3135eb1f847bd"
+  },
+  {
+    "path": "vendor/kerosene/include/kerosene_addon.h",
+    "sha": "b29bc5c3c40fd2efe0ea0085830eaf2b18e1aa5a"
+  },
+  {
+    "path": "vendor/kerosene/sdk/vicehook/LICENSE",
+    "sha": "c93b0f2b7ac4713b6ab8910aa13c2e2cda384fa6"
+  },
+  {
+    "path": "vendor/kerosene/sdk/vicehook/NOTICE.md",
+    "sha": "56c61e863cf9d8df4924b35132e6fd345b4eb872"
+  },
+  {
+    "path": "vendor/kerosene/sdk/vicehook/ViceHook.def",
+    "sha": "55c86c9b99fc901b0e0cd514ba2246a8a5e53e5e"
+  },
+  {
+    "path": "vendor/kerosene/sdk/vicehook/inc/main.h",
+    "sha": "c7bd5b558ce8796658bda62184308516a77c4cf3"
+  },
+  {
+    "path": "vendor/kerosene/sdk/vicehook/inc/nativecaller.h",
+    "sha": "e0b55478fbbfc609300d0c8c3d01381dba7a895e"
+  },
+  {
+    "path": "vendor/kerosene/sdk/vicehook/inc/natives.h",
+    "sha": "81a2c5a378b4ed19276f43796f5236174837b9f2"
+  },
+  {
+    "path": "vendor/kerosene/sdk/vicehook/inc/types.h",
+    "sha": "a54da6ee31904c3553abfdcead8a8d7c6cd9d478"
+  },
+  {
+    "path": "vendor/kerosene/src/addons.cpp",
+    "sha": "a0c4a76155c7ea6975455f214afd845644601025"
+  },
+  {
+    "path": "vendor/kerosene/src/animals.cpp",
+    "sha": "d59304b7e210eb3dd5056ba736b1b8c07c267d4f"
+  },
+  {
+    "path": "vendor/kerosene/src/animations.cpp",
+    "sha": "bb4e97e5e88f019cb5ae2b6f338731d18e401b93"
+  },
+  {
+    "path": "vendor/kerosene/src/animations_data.inc",
+    "sha": "f5edf2283c74d73b57f81795d63dbd4c62489dd2"
+  },
+  {
+    "path": "vendor/kerosene/src/asplayer.cpp",
+    "sha": "e13dddf59059541f960d4805ba5c14d80293c71e"
+  },
+  {
+    "path": "vendor/kerosene/src/autodrive.cpp",
+    "sha": "793184a1d2a9e25884ef7b211f0de2453bb5853d"
+  },
+  {
+    "path": "vendor/kerosene/src/bodyguards.cpp",
+    "sha": "268a59eab0de55078b7254eb24f96c91692c36f9"
+  },
+  {
+    "path": "vendor/kerosene/src/bodyshape.cpp",
+    "sha": "73e38b161d3576f6597c629de70af235acb48c13"
+  },
+  {
+    "path": "vendor/kerosene/src/bookmarks.cpp",
+    "sha": "27817f669fa984862fa09824360212364dd8e6d4"
+  },
+  {
+    "path": "vendor/kerosene/src/builds/b1794606036.h",
+    "sha": "50e66c0d0964261165e71c82af933ab0a2384492"
+  },
+  {
+    "path": "vendor/kerosene/src/builds/build_data.h",
+    "sha": "7423b910c30234df336d107719bda1479d36ec86"
+  },
+  {
+    "path": "vendor/kerosene/src/builds/builds.h",
+    "sha": "eeb3c6418da6cbad40565fc91428b6ae74bd97bc"
+  },
+  {
+    "path": "vendor/kerosene/src/carry.cpp",
+    "sha": "534a9c2e027c658a264c19b68c9e1e1d9aa40e14"
+  },
+  {
+    "path": "vendor/kerosene/src/core.h",
+    "sha": "cf2d59f4f83922f6cbfd6b97189fe5028ecb65fa"
+  },
+  {
+    "path": "vendor/kerosene/src/criminal.cpp",
+    "sha": "b56661d35195c1fc1825651fe079ed38af51f985"
+  },
+  {
+    "path": "vendor/kerosene/src/engine.h",
+    "sha": "37419cb6abd1b40a35c1e53a488d2ceed9772e1f"
+  },
+  {
+    "path": "vendor/kerosene/src/engine_vicehook.cpp",
+    "sha": "8b9076e523215ffa51c488f9b1c5eaac13e20a7e"
+  },
+  {
+    "path": "vendor/kerosene/src/failsafe.cpp",
+    "sha": "45a36fdc20ec304e362d669e51c85208e32a6a90"
+  },
+  {
+    "path": "vendor/kerosene/src/firstperson.cpp",
+    "sha": "d36f1156a423a29f868ff3fc079b8347315b3863"
+  },
+  {
+    "path": "vendor/kerosene/src/freecam.cpp",
+    "sha": "532edd971ec115a14fda40ed47d9058136e730e2"
+  },
+  {
+    "path": "vendor/kerosene/src/fuel.cpp",
+    "sha": "fec4af2ddc2835c09dac40d01670c3961c377603"
+  },
+  {
+    "path": "vendor/kerosene/src/game.cpp",
+    "sha": "362389148afb7dd490de3cfcd315d6362b5ff86d"
+  },
+  {
+    "path": "vendor/kerosene/src/hashspawn.cpp",
+    "sha": "f0d1b93277d331e4ec0bc051f1168de2dd5402eb"
+  },
+  {
+    "path": "vendor/kerosene/src/heat.cpp",
+    "sha": "b9dd7e8255cfc753d9761bb20e4ed5dc5cbc8956"
+  },
+  {
+    "path": "vendor/kerosene/src/i18n.cpp",
+    "sha": "095402e285261cbadce15c0b4a97402c412fa7a7"
+  },
+  {
+    "path": "vendor/kerosene/src/instance.cpp",
+    "sha": "850d55bc23dd9be4e8c98dca78aaf4ff0aff973c"
+  },
+  {
+    "path": "vendor/kerosene/src/jobs.cpp",
+    "sha": "b8be9f8d7c3cf5f76983ab53cc5d0c91fa554bd7"
+  },
+  {
+    "path": "vendor/kerosene/src/kerosene.h",
+    "sha": "89808b1da04f56872b8eb26fa53eed9de9a728e6"
+  },
+  {
+    "path": "vendor/kerosene/src/keybinds.cpp",
+    "sha": "c29fe2259b2f6fbcda564f0ec86661bc29c1e88e"
+  },
+  {
+    "path": "vendor/kerosene/src/locations.cpp",
+    "sha": "08d21e9e7187a985364386d3411648485092b325"
+  },
+  {
+    "path": "vendor/kerosene/src/looks.cpp",
+    "sha": "9d412bf627018397ea3f3ad33e34fac00c196030"
+  },
+  {
+    "path": "vendor/kerosene/src/main.cpp",
+    "sha": "f5c38fb202073968661080d4e18f2204fc9add40"
+  },
+  {
+    "path": "vendor/kerosene/src/metaped.cpp",
+    "sha": "c5425458ab0adc0558f47017e536417efd06fa9e"
+  },
+  {
+    "path": "vendor/kerosene/src/models.cpp",
+    "sha": "35c8cfe522a984e9c12fd7be10213e4c0d44647d"
+  },
+  {
+    "path": "vendor/kerosene/src/models_default.inc",
+    "sha": "03deaa378188ffb5301213729c03b13ae7430d2e"
+  },
+  {
+    "path": "vendor/kerosene/src/noclip.cpp",
+    "sha": "8429133a54d81cf91f17eebfaa332978df166546"
+  },
+  {
+    "path": "vendor/kerosene/src/nokey.cpp",
+    "sha": "4779c96b889506bc5768ab1939738e3fa722655c"
+  },
+  {
+    "path": "vendor/kerosene/src/npc.cpp",
+    "sha": "db583c799b1a7c60278eecadc2fb2c82a9e1c550"
+  },
+  {
+    "path": "vendor/kerosene/src/pads.cpp",
+    "sha": "9538385bdfdf1b8c49959ef85f42399a870c36c9"
+  },
+  {
+    "path": "vendor/kerosene/src/ped_bodies.inc",
+    "sha": "50157452a8e42bdf683d6ebfe2dc9a79a3e26a7e"
+  },
+  {
+    "path": "vendor/kerosene/src/peds.cpp",
+    "sha": "250f797bab99f8f1e21b7460fbd4c16cb860d714"
+  },
+  {
+    "path": "vendor/kerosene/src/player.cpp",
+    "sha": "7451f598a50bf5775483107e3a44b71cc5c3aad7"
+  },
+  {
+    "path": "vendor/kerosene/src/relationship.cpp",
+    "sha": "04324b7da31e21be1591fca3cd10b88861fe05f1"
+  },
+  {
+    "path": "vendor/kerosene/src/remember.cpp",
+    "sha": "53849cdb99816a80ca802ef4a3b3afc36ea4a22c"
+  },
+  {
+    "path": "vendor/kerosene/src/reset.cpp",
+    "sha": "2cbaa10e6a518f3131133bdcb61ef366c8625dc4"
+  },
+  {
+    "path": "vendor/kerosene/src/sandbox.cpp",
+    "sha": "f428e55498fb1f12d91b1be86e73b61550a1322d"
+  },
+  {
+    "path": "vendor/kerosene/src/selftest.cpp",
+    "sha": "8963c6520f5cbc2bffdb7cb0932795c7a23eef99"
+  },
+  {
+    "path": "vendor/kerosene/src/settings.cpp",
+    "sha": "2076c7e4f09c307cdd20236707ebe03633def251"
+  },
+  {
+    "path": "vendor/kerosene/src/siren.cpp",
+    "sha": "45909a0342cf9a28109f518a56bc18542d5f87bb"
+  },
+  {
+    "path": "vendor/kerosene/src/spawn.cpp",
+    "sha": "ad96dbffa47c7275bd37efc7608724345c4832b8"
+  },
+  {
+    "path": "vendor/kerosene/src/speedometer.cpp",
+    "sha": "e0ccd7979c300add5328c270e683767d51e28595"
+  },
+  {
+    "path": "vendor/kerosene/src/spooner.cpp",
+    "sha": "8e0f4db2f37cf98f7698b6d79b4490d8db2696fe"
+  },
+  {
+    "path": "vendor/kerosene/src/teleport.cpp",
+    "sha": "c2470b763a6f8895c1722d08f6c9917bd76a3141"
+  },
+  {
+    "path": "vendor/kerosene/src/tracker_presets.inc",
+    "sha": "29e97fe20f9b1aee22a51066895cdafe373024f6"
+  },
+  {
+    "path": "vendor/kerosene/src/trackers.cpp",
+    "sha": "236f77144be7f6b85686aa2e6224f87dbcfd94b6"
+  },
+  {
+    "path": "vendor/kerosene/src/training_data.cpp",
+    "sha": "10a3f38c4069993d0020b403af0664c4d865ff52"
+  },
+  {
+    "path": "vendor/kerosene/src/training_data.h",
+    "sha": "cbda4870539efce987acc2d5f88b3ffabbebdadf"
+  },
+  {
+    "path": "vendor/kerosene/src/training_menu.cpp",
+    "sha": "bebd55d1453aef24e5a0b01f812bd021ee6e1bf3"
+  },
+  {
+    "path": "vendor/kerosene/src/ui.cpp",
+    "sha": "fab3de74c629593b1a6e1779d53e602d8beb34dd"
+  },
+  {
+    "path": "vendor/kerosene/src/util.cpp",
+    "sha": "2d382c7a56569c2eb43103706e955d955c7610c1"
+  },
+  {
+    "path": "vendor/kerosene/src/vehcustom.cpp",
+    "sha": "6a2f3ce0b0174c7bb636a7e422417f750f2cc9a5"
+  },
+  {
+    "path": "vendor/kerosene/src/vehicles.cpp",
+    "sha": "44334c966a0aeca70dc5d6758b880ab09d10e2cb"
+  },
+  {
+    "path": "vendor/kerosene/src/vehmods.cpp",
+    "sha": "e0ce8a7cb3860386ad6f4441ea7adf204d38783c"
+  },
+  {
+    "path": "vendor/kerosene/src/vehpresets.cpp",
+    "sha": "a8203eddf55733fcd4f9b522f67d760f265d0a1a"
+  },
+  {
+    "path": "vendor/kerosene/src/vehsaved.cpp",
+    "sha": "d73c44f1d3e95ec119113c6fb7222ab08cc49d21"
+  },
+  {
+    "path": "vendor/kerosene/src/vehshop.cpp",
+    "sha": "583f99e0d0fd3b53fd123d130e9d8a4fcea7c40b"
+  },
+  {
+    "path": "vendor/kerosene/src/version.h",
+    "sha": "3eb5338c3998f9af20d823c5ef04be8086feaf44"
+  },
+  {
+    "path": "vendor/kerosene/src/visuals.cpp",
+    "sha": "d988998094e75554c4078df0cc142fec83df1875"
+  },
+  {
+    "path": "vendor/kerosene/src/wallet.cpp",
+    "sha": "91bc0422592e4b59ce4189ab729b852fe8fb2a24"
+  },
+  {
+    "path": "vendor/kerosene/src/wardrobe.cpp",
+    "sha": "1f37f2c3696cf92f47f214e9e47b4d1ae9427a76"
+  },
+  {
+    "path": "vendor/kerosene/src/wardrobe_catalog.inc",
+    "sha": "9e5253c7aabe1b91cbcc256ef8b000efc79f0af1"
+  },
+  {
+    "path": "vendor/kerosene/src/weapons.cpp",
+    "sha": "9be5584fa300c09a63010358c6d061d6af53ea74"
+  },
+  {
+    "path": "vendor/kerosene/src/weapons_default.inc",
+    "sha": "301871a8e5ecf6a4b9254bef776468a7d33de1d5"
+  },
+  {
+    "path": "vendor/kerosene/src/wearlook.cpp",
+    "sha": "97c67fc9131b046748ba0a61526614df188602b2"
+  },
+  {
+    "path": "vendor/kerosene/src/weather.cpp",
+    "sha": "9763e78d0789b2dfb2565a1ad475a1c9c7de4724"
+  },
+  {
+    "path": "vendor/kerosene/src/weather_types.inc",
+    "sha": "3db0b9a54c56e0c2a8aeafbb71e0de697abf53ac"
+  },
+  {
+    "path": "vendor/kerosene/src/world.cpp",
+    "sha": "abdb32cee8ca01b3d1562331f43c3dd70944fee4"
+  },
+  {
+    "path": "vendor/vicehook/LICENSE",
+    "sha": "c93b0f2b7ac4713b6ab8910aa13c2e2cda384fa6"
+  },
+  {
+    "path": "vendor/vicehook/NOTICE.md",
+    "sha": "56c61e863cf9d8df4924b35132e6fd345b4eb872"
+  },
+  {
+    "path": "vendor/vicehook/data/LICENSE-nativedb",
+    "sha": "da6ab6cc8f333d7e89a99812866df8f24374d47c"
+  },
+  {
+    "path": "vendor/vicehook/loader/xinput1_4.cpp",
+    "sha": "8fac891bd59e5c7024c51b8dcc4ddc5363e078b7"
+  },
+  {
+    "path": "vendor/vicehook/loader/xinput1_4.def",
+    "sha": "8ab2fcd4db7ae3847dadd098018bbee936f7c1e0"
+  },
+  {
+    "path": "vendor/vicehook/sdk/inc/main.h",
+    "sha": "ea7c68c9a2aabda689346ed1759d152f7d802ce7"
+  },
+  {
+    "path": "vendor/vicehook/sdk/inc/nativecaller.h",
+    "sha": "e0b55478fbbfc609300d0c8c3d01381dba7a895e"
+  },
+  {
+    "path": "vendor/vicehook/sdk/inc/types.h",
+    "sha": "a54da6ee31904c3553abfdcead8a8d7c6cd9d478"
+  },
+  {
+    "path": "vendor/vicehook/src/console.cpp",
+    "sha": "9f0d0d6cceb51d186a07efbb4d4b18013a283ae4"
+  },
+  {
+    "path": "vendor/vicehook/src/core.cpp",
+    "sha": "43a25fe21ebd60168bc581ef6650b3f350d3a1b8"
+  },
+  {
+    "path": "vendor/vicehook/src/core.h",
+    "sha": "b548ef3fb42fc7404e5e840fb771535def2915c7"
+  },
+  {
+    "path": "vendor/vicehook/src/input.cpp",
+    "sha": "92f9326c823fa18e5b66a7e3a4fdbdd49c45d461"
+  },
+  {
+    "path": "vendor/vicehook/src/native_table.inc",
+    "sha": "89cfd803febe46966c3ea9f2d03be8c18bde5d81"
+  },
+  {
+    "path": "vendor/vicehook/src/overlay.cpp",
+    "sha": "a621f12d7e92b488325119ccbb80bd86e3a808fa"
+  },
+  {
+    "path": "vendor/vicehook/src/overlay_dirty.h",
+    "sha": "8eb4d1999d40c67aed9a92718260b3e69d9bfd1f"
+  },
+  {
+    "path": "vendor/vicehook/src/spawn.cpp",
+    "sha": "5f72f756280e2537ac0aaf26dc3159c05acde570"
+  },
+  {
+    "path": "vendor/vicehook/src/trace.cpp",
+    "sha": "fea38a1b04170737b6f5a658eeae778e7b161298"
+  },
+  {
+    "path": "vendor/vicehook/src/version.h",
+    "sha": "adb8c79ed9664edb7208385ef652c7be6919b802"
+  },
+  {
+    "path": "vendor/minhook/LICENSE.txt",
+    "sha": "74dea27229c05b53b095aa22b9ee7ee9f549e414"
+  },
+  {
+    "path": "vendor/minhook/include/MinHook.h",
+    "sha": "15c0a875c3f3e54c55775d671030cdd63859a644"
+  },
+  {
+    "path": "vendor/minhook/src/buffer.c",
+    "sha": "8f9fbcea4483257c12da744902519228d89551e1"
+  },
+  {
+    "path": "vendor/minhook/src/buffer.h",
+    "sha": "204d551bffb7f11760bc1e474aa835e55f4cbb00"
+  },
+  {
+    "path": "vendor/minhook/src/hde/hde64.c",
+    "sha": "c23e2fc6fbaa109cf965a59f36e824afe0eb02ba"
+  },
+  {
+    "path": "vendor/minhook/src/hde/hde64.h",
+    "sha": "ecbf4df958ac24646c0ba645ee4ba8340e8a74c8"
+  },
+  {
+    "path": "vendor/minhook/src/hde/pstdint.h",
+    "sha": "84d82a012311a72f5dfb1fc88554f7820fbdf216"
+  },
+  {
+    "path": "vendor/minhook/src/hde/table64.h",
+    "sha": "01d4541f97765a1fe14ad4a60f3705156abaf176"
+  },
+  {
+    "path": "vendor/minhook/src/hook.c",
+    "sha": "ce65e577fdcfc3c4711321e6248c383a11db1dc1"
+  },
+  {
+    "path": "vendor/minhook/src/trampoline.c",
+    "sha": "ac37f0f1b8fa9d8c5b256356a274ed6a6ae353b5"
+  },
+  {
+    "path": "vendor/minhook/src/trampoline.h",
+    "sha": "bdffdac0a7bc838b52dd35733c943a9d5c7bc7b5"
+  },
+  {
+    "path": "vendor/quic/msquic.h",
+    "sha": "5879d422d678d32105b4c5d0ca0d57b8ae53f22c"
+  },
+  {
+    "path": "vendor/quic/msquic_winuser.h",
+    "sha": "f219d04881b8890148d4741cefd89680844b98c9"
+  }
+]

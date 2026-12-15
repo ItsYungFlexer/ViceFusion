@@ -1,0 +1,26 @@
+name: Upstream and dependency review
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '24 12 * * 1'
+permissions:
+  contents: read
+jobs:
+  review:
+    runs-on: windows-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          persist-credentials: false
+      - shell: pwsh
+        run: |
+          ./tools/audit.ps1
+          ./tools/check-upstream.ps1 -SelfTest
+          ./tools/check-upstream.ps1
+          ./tools/test-manifest.ps1
+      - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9
+        with:
+          name: upstream-review
+          path: review-output/
+          retention-days: 14

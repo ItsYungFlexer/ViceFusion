@@ -1,0 +1,361 @@
+{
+  "asOf": "2026-12-14",
+  "projects": [
+    {
+      "repo": "ACDevkit/Kerosene",
+      "head": "fa6cc9adc9f4b1e6673873126b0fb9be2789e404",
+      "history": [
+        "Update image link in README.md",
+        "Fix formatting issue in README.md",
+        "Update README.md",
+        "Update README.md"
+      ],
+      "releases": [
+        "v0.12.0-alpha",
+        "v0.11.1-alpha",
+        "v0.11.0-alpha"
+      ],
+      "issues": [
+        [
+          197,
+          "Vehicles"
+        ],
+        [
+          195,
+          "Feature Request: No Spread and GTA V Style Gunplay"
+        ],
+        [
+          194,
+          "[Feature Request] Add Always Shoeless toggle"
+        ],
+        [
+          193,
+          "kerosene keeps me in first person mode"
+        ],
+        [
+          192,
+          "[Feature Request]Could you please add NPC hairstyles so Lucia and Jason are able to use them? Thank "
+        ]
+      ],
+      "prs": [
+        [
+          198,
+          "Settings > Advanced > Install Update: update while you play, then Kerosene reloads itself"
+        ],
+        [
+          190,
+          "Body Shape: add Body Volume controls, garment auto-fit, and hot-reload pose-hook resilience"
+        ],
+        [
+          189,
+          "i18n(zh-CN): translate everything 0.12.0 added"
+        ]
+      ],
+      "releaseSha": "b7ab6d319d63040d505060cc14e0655363188218",
+      "license": "MIT"
+    },
+    {
+      "repo": "ACDevkit/vicehook",
+      "head": "cbc60af2ac621dd7adf8fbd06ede9f90908fb3d9",
+      "history": [
+        "README: lead with what it is (script hook, .asi loader, trainer) and link the project page",
+        "Spawning: spawnObject, spawnVehicle, spawnPed and the console's spawn command (0.3.0)",
+        "SPAWNING.md: where the script programs are, and why tracing beats reading them",
+        "SPAWNING.md: where a task's result lands (header, alignment, write barrier)"
+      ],
+      "releases": [],
+      "issues": [],
+      "prs": [
+        [
+          3,
+          "Add story-mode strength and cardio requests for Kerosene"
+        ],
+        [
+          2,
+          "ViceMenu: Add vehicle spawner, automatic engine starting and improved input handling"
+        ]
+      ],
+      "license": "MIT",
+      "branch": "larp-support",
+      "branchSha": "cf3a3b08790937e9c1ebb50a180121cbe4e4e945"
+    },
+    {
+      "repo": "Satanas1275/Kerosene-multiplayer",
+      "head": "acc1505a44f9c3d9a9832fa593235f86b328e63c",
+      "history": [
+        "Walk a remote player by default, and say what the doubles do now",
+        "Merge pull request #3 from ltzLegend/lobby-fixes",
+        "Legs: a player off the ground is placed where it is, and walks again when it lands",
+        "Lobby: the sweep keeps the player's cars and stays on the host's street; what a pass costs"
+      ],
+      "releases": [
+        "1.1.1",
+        "1.1.0",
+        "1.0.1"
+      ],
+      "issues": [
+        [
+          4,
+          "Collaboration Request / Merge of Knowledge"
+        ],
+        [
+          1,
+          "Warning"
+        ]
+      ],
+      "prs": [
+        [
+          3,
+          "Lobby fixes: hidden guide stays hidden, noclip, automatic gait, street sweep"
+        ],
+        [
+          2,
+          "Legs under larp: doubles walk, run and sprint after a hidden guide"
+        ]
+      ],
+      "releaseSha": "6f61128e7c440875d7962cf02bdfced902ea9fa6",
+      "license": "CC BY-NC-SA 4.0"
+    },
+    {
+      "repo": "joeplenty/menyoo-dx12",
+      "head": "f2e7d770d797bb6cb265fe900a51a81b472d6460",
+      "history": [
+        "v4.3.0: Story Mode Co-Op (2P/4P) changelog, 9-language packs, installer/docs & SDK version bump",
+        "v4.2.9: Changelog, 9-language packs (incl. German de-DE), example configs & SDK version bump",
+        "v4.2.8: Changelog, 8-language packs, example configs & SDK version bump",
+        "Release v4.2.7"
+      ],
+      "releases": [
+        "v4.3.0",
+        "v4.2.9",
+        "v4.2.8"
+      ],
+      "issues": [
+        [
+          165,
+          "Not working in VODKA 0.7.3"
+        ],
+        [
+          164,
+          "Trojan Virus detected Tecabans.STV!cl"
+        ],
+        [
+          163,
+          "turn off mods before starting"
+        ],
+        [
+          162,
+          "trojan"
+        ],
+        [
+          161,
+          "BuckMe does not seem to work with Family saving account"
+        ],
+        [
+          160,
+          "Config"
+        ]
+      ],
+      "prs": [
+        [
+          35,
+          "Add Simplified Chinese (zh-CN) language pack — 3557 entries"
+        ],
+        [
+          28,
+          "Add Simplified Chinese (zh-CN) language pack"
+        ],
+        [
+          24,
+          "Clarify cash-add feedback while the transaction is pending"
+        ]
+      ],
+      "releaseSha": "f2e7d770d797bb6cb265fe900a51a81b472d6460",
+      "license": "proprietary core, MIT docs and C99 wire header"
+    },
+    {
+      "repo": "VI-MP/VI-MP",
+      "head": "34287801c51896e4675709ab4ab105f2610c3714",
+      "history": [
+        "chore(release): 0.3.0 stable from develop (0.3.0-beta.8)",
+        "Merge pull request #71 from bcortezf/release/0.3.0-beta.8",
+        "chore(release): 0.3.0-beta.8",
+        "Merge pull request #70 from bcortezf/fix/sync-defaults-on"
+      ],
+      "releases": [
+        "v0.3.1-beta.4",
+        "v0.3.1-beta.3",
+        "v0.3.1-beta.2"
+      ],
+      "issues": [
+        [
+          83,
+          "Proposal: draw NUI pages inside the game's frame (FIVEM-COMPAT §7, option 2)"
+        ],
+        [
+          79,
+          "GPL -> AGPL"
+        ]
+      ],
+      "prs": [
+        [
+          84,
+          "feat(server): keep a resource's SQL to its own tables (vimp_db_strict)"
+        ],
+        [
+          82,
+          "chore(release): 0.3.1-beta.4"
+        ],
+        [
+          81,
+          "feat(launcher): Discord presence, with the server and a Join button"
+        ]
+      ],
+      "releaseSha": "b7aacaf396ef1027c6520e24694655d083ca743e",
+      "license": "GPL-3.0",
+      "stable": "v0.3.0"
+    },
+    {
+      "repo": "traidy2222/sixm",
+      "head": "28f5469c54c106a61714d628d678f08ec5fd928b",
+      "history": [
+        "Update README.md with the correct Fluxer link (#232)",
+        "Build 191 (#230)",
+        "Chat: Tab completion, /help <command>, one /tp, admin moves (#224)",
+        "Ambient off also clears the cars already parked there (#228)"
+      ],
+      "releases": [
+        "p11.196",
+        "p11.195",
+        "p11.194"
+      ],
+      "issues": [],
+      "prs": [
+        [
+          240,
+          "feat: add optional JSON output for local player and resource listings"
+        ],
+        [
+          239,
+          "Server browser: close on Join, and come back if the join fails"
+        ],
+        [
+          238,
+          "NUI: show pages under Wine by capturing them"
+        ]
+      ],
+      "releaseSha": "9bd76371345fff7323b3ab832c1824e4959195e1",
+      "license": "GPL-3.0"
+    },
+    {
+      "repo": "ReVIvedMP/ReVIved-MP",
+      "head": "60ea182faa435df8e221008595c40b3746dcb779",
+      "history": [
+        "PUBLIC-COPY.md: make the copy from a full mirror clone, never a shallow checkout; 0.0.91 copy pushed (fast-f",
+        "README: 0.0.76-0.0.91 in At a glance, the achievements log and Releases (0.0.91 published); Phase 3 in progr",
+        "tools/tester-release: Publish-Release.cmd/.ps1 for the owner: checks the newest zip against the SHA-256 in i",
+        "README: the F8 mod menu section (0.0.91), new controls, Launcher 3.0.1 (Splitscreen card, updater), status 0"
+      ],
+      "releases": [
+        "v0.1.134",
+        "v0.1.122",
+        "v0.1.97"
+      ],
+      "issues": [
+        [
+          7,
+          "Source code ?"
+        ],
+        [
+          6,
+          "GPL -> AGPL"
+        ],
+        [
+          5,
+          "Chat box renders CJK text as white boxes: the embedded Scaleform movie only carries DejaVu Sans Bold"
+        ],
+        [
+          2,
+          "Collaboration Request / Merge of Knowledge"
+        ]
+      ],
+      "prs": [
+        [
+          4,
+          "feat(launcher): language switcher and drop-in JSON locale packs (English, Simplified Chinese)"
+        ],
+        [
+          3,
+          "Refine state and vehicle handling with clean_name enhancements"
+        ],
+        [
+          1,
+          "Launcher: VODKA runner support with full graphics-settings pass-through, the Mods page (custom radio"
+        ]
+      ],
+      "releaseSha": "60ea182faa435df8e221008595c40b3746dcb779",
+      "license": "GPL-3.0"
+    },
+    {
+      "repo": "skuza-oss/vodka",
+      "head": "8ae22b02f19c15bf0da60a8f0d4fb076004e88f7",
+      "history": [
+        "release: prepare v0.7.3 (zero-rebuild RTX 40 tile fix, all-RTX DLSS 5, streaming/CPU pacing, Tauri Linux)",
+        "ci: harden anti-malware guard against homoglyph and fake-download spam",
+        "Preserve promoted shader sidecars across releases and reject incomplete replacements",
+        "release: prepare v0.7.2"
+      ],
+      "releases": [
+        "v0.7.3",
+        "v0.7.2",
+        "v0.7.1"
+      ],
+      "issues": [
+        [
+          2355,
+          "[Linux/Proton] The game closed unexpectedly"
+        ],
+        [
+          2354,
+          "[Removed automatically by anti-malware guard]"
+        ]
+      ],
+      "prs": [
+        [
+          2353,
+          "launcher(linux): detect the NVIDIA card beside an active integrated GPU"
+        ],
+        [
+          2352,
+          "thin: restore always-above-normal translator priority by default (#2301)"
+        ],
+        [
+          2351,
+          "dlss-nr: accept FAT/exFAT file identity and log why verification fails (#2339)"
+        ]
+      ],
+      "releaseSha": "8ae22b02f19c15bf0da60a8f0d4fb076004e88f7",
+      "license": "GPL-3.0"
+    },
+    {
+      "repo": "microsoft/msquic",
+      "head": "95fb33d11402272ef81082591212e5324cc9a647",
+      "releaseSha": "95fb33d11402272ef81082591212e5324cc9a647",
+      "releases": [
+        "v2.5.12"
+      ],
+      "license": "MIT",
+      "scope": "SDK only, installed runtime checked separately"
+    },
+    {
+      "repo": "TsudaKageyu/minhook",
+      "head": "9fbd087432700d73fc571118d6a9697a36443d88",
+      "releaseSha": "9fbd087432700d73fc571118d6a9697a36443d88",
+      "releases": [
+        "v1.3.3"
+      ],
+      "license": "BSD-2-Clause and included notices",
+      "scope": "ViceHook build dependency"
+    }
+  ]
+}
