@@ -1,29 +1,69 @@
-# ViceFusion 0.5.0 preview 2 · Hamachi
+![ViceFusion — two-player sandbox](docs/art/vicefusion.svg)
 
-**Two-player private sandbox for Windows x64.** The standalone encrypted localhost test has passed. Two separate PCs, the game and the visual quality of the new features still need testing. Keep your working installation and saves separate. Read [AUDIT.md](AUDIT.md) and [TESTING.md](TESTING.md) before loading game components.
+<p align="center">
+  <strong>v0.5.0 Preview 2</strong> &nbsp; · &nbsp; Windows x64 &nbsp; · &nbsp; Private LAN &amp; Hamachi
+</p>
+<p align="center">
+  <a href="TESTING.md"><strong>Install &amp; test</strong></a> &nbsp; / &nbsp;
+  <a href="#start-a-room">Host &amp; join</a> &nbsp; / &nbsp;
+  <a href="#game-modes">Game modes</a> &nbsp; / &nbsp;
+  <a href="BUILD.md">Build from source</a> &nbsp; / &nbsp;
+  <a href="AUDIT.md">Security review</a>
+</p>
 
-## Upgrading from preview 1
+Meet a friend at Ocean Beach, cruise the coast, then see who can outrun the other for 90 seconds. ViceFusion adds a private two-player room to Kerosene with shared driving, a live scoreboard and three opt-in competitions.
+
+> [!IMPORTANT]
+> **Development preview.** Encrypted localhost tests passed. Two-PC gameplay, visuals and stability still need testing. Use a separate installation and disposable saves. Read the [security review](AUDIT.md) and [setup checklist](TESTING.md) before loading the mods.
+
+## Start a room
+
+Both players need **Preview 2**. Follow the [installation checklist](TESTING.md) first. For Hamachi, get both PCs online in the same Hamachi network before opening ViceFusion.
+
+<details>
+<summary><strong>Upgrading from Preview 1?</strong></summary>
 
 Both PCs need the new addon and companion. Close the game and both old companions. Extract preview 2 into a fresh folder. Keep the old folder for rollback. In an isolated preview 1 test installation, back up the current mods, then replace the three native files in **mods** with the versions from **game/mods** in this ZIP. Leave the Kerosene data folder alone. The loader and named locations are identical to preview 1. Run the new **bin/ViceFusion.exe** from the new folder. For a fresh installation follow TESTING.md.
 
-## A first session
+</details>
 
-1. Use the same preview on both PCs. A VF2 session cannot mix with 0.1.0. For a controlled installation, follow [the setup checklist](TESTING.md).
-2. On the host PC, open **bin/ViceFusion.exe** and press **H**. In the game, open **F4 → Addons → ViceFusion → Network Settings**. For Hamachi, first make sure both PCs are online in the same Hamachi network before opening ViceFusion. Select **Use my Hamachi IP** and verify **Direct Connect** shows this host’s Hamachi IPv4. For a regular LAN, enter the host PC’s private IPv4 manually. The default 127.0.0.1 stays on that PC. Return to ViceFusion, check **Destination** and select **Enter Room**.
-3. Privately share the complete **VF2** ticket printed by the host with just one friend. It includes the host address, port, certificate pin and guest credential. Anyone with it can try to use the guest slot until the server stops.
-4. On the other PC, open **bin/ViceFusion.exe**, press **J**, paste the complete ticket and press Enter. Input is hidden. Confirm the expected address in the console and game, then select **Enter Room**. Both players may keep the default name.
-5. Meet at the same named location. Try **Teleport → Locations → By Region → Vice Beach → Ocean Beach**. Close the menu to see your friend’s distance, wanted stars and activity. If the HUD is missing, check **Show HUD** and the trainer’s clean mode.
-6. For the first drive, both select **Shared Streets → Mirror nearby cars**. The guest can independently choose **Follow host time & weather**. Read the status and car count on the same page. Start with Auto.
-7. For a match, both select the same **Activities → Your pick** and meet within 120 m. A three-second countdown starts when both are eligible. Either player can select **Return to Free Roam**.
+### Host
 
-## Hamachi troubleshooting
+1. Open `bin/ViceFusion.exe` and press <kbd>H</kbd>.
+2. In the game, open <kbd>F4</kbd> → **Addons → ViceFusion → Network Settings**.
+3. Select **Use my Hamachi IP**, or enter your private LAN IPv4 in **Direct Connect**. Leave the port at `37941` unless you’ve changed it. The default `127.0.0.1` only works on your own PC.
+4. Go back, check **Destination** and choose **Enter Room**. Send the full **VF2** invite from the console privately to your friend.
+
+> [!CAUTION]
+> The invite contains your address, port, certificate pin and guest credential. Anyone with the ticket can try to take the guest slot until the server stops. Keep it out of screenshots and public chats.
+
+### Guest
+
+1. Open `bin/ViceFusion.exe`, press <kbd>J</kbd>, paste the complete invite and press <kbd>Enter</kbd>. Input stays hidden.
+2. Check that the destination matches your friend’s address in the console and in the game.
+3. Open <kbd>F4</kbd> → **Addons → ViceFusion → Enter Room**. The invite supplies the address. You can both keep the default player name.
+
+<details>
+<summary><strong>Hamachi troubleshooting</strong></summary>
 
 - **Button missing** — Check **Security & About**. It should show 0.5.0 preview 2. Check the active runtime’s mods folder and restart after changing the files.
 - **No adapter found** — Start Hamachi, then reopen the companion and press H. The companion expects one active LogMeIn Hamachi Virtual Ethernet Adapter with a preferred 25.x.x.x IPv4 address.
 - **Wrong address** — Use only the host’s IPv4 in Direct Connect. Leave 37941 in the separate Port field. The guest only needs the complete VF2 invite in the companion.
 - **See console** — Check the exact message. Confirm that the host can see the friend online in Hamachi and that the guest sees the intended destination. Keep the full invite private. There is no automatic fallback to the public internet.
 
-## Games
+</details>
+
+### Meet at Ocean Beach
+
+Choose **Teleport → Locations → By Region → Vice Beach → Ocean Beach** on both PCs. Close the menu to see your friend’s distance, wanted stars and activity. If the overlay is missing, check **Show HUD** and the trainer’s clean mode.
+
+For a shared drive, both select **Shared Streets → Mirror nearby cars**. Start with **Auto** and check the car count on that page. The guest can also enable **Follow host time & weather**.
+
+## Game modes
+
+![Steering wheel, crown, reticle and siren icons for the four modes](docs/art/modes.svg)
+
+Pick the same game under **Activities → Your pick** and meet within **120 m**. When both players are eligible, a three-second countdown begins. Either player can choose **Return to Free Roam** at any time.
 
 | Mode | How to win |
 |---|---|
@@ -34,7 +74,7 @@ Both PCs need the new addon and companion. Close the game and both old companion
 
 Rounds pause for stale positions, a teleport, missing vehicles in a chase, driving during a duel, or exceeding the active distance limit. Rematches begin after eight seconds with a new countdown. Roles alternate for Crown Run and Hot Pursuit.
 
-## What your friend sees
+## What syncs
 
 | Feature | Scope in this preview |
 |---|---|
@@ -50,4 +90,6 @@ The same 1,414 named places are included under **game/mods/Kerosene/locations.tx
 
 Select **Disconnect** before stopping the companion with Ctrl+C. End the server to invalidate invites. Close the game, retire the entire test copy and restore clean saves. Time and other changes may persist in a save. Keep your previous setup intact.
 
-[Source comparison](RESEARCH.md) · [Test plan](TESTING.md) · [Build](BUILD.md) · [Architecture](ARCHITECTURE.md) · [Security](SECURITY.md) · [Known limits](ROADMAP.md) · [Licenses](THIRD_PARTY.md)
+---
+
+**Project docs** &nbsp; [Architecture](ARCHITECTURE.md) · [Source comparison](RESEARCH.md) · [Security](SECURITY.md) · [Known limits](ROADMAP.md) · [Changes](CHANGELOG.md) · [Licenses](THIRD_PARTY.md)

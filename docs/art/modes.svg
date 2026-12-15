@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="172" viewBox="0 0 1600 172" role="img" aria-label="Free Roam, Crown Run, Lock Duel and Hot Pursuit">
+<defs><linearGradient id="night" x2="1" y2=".3"><stop stop-color="#130e39"/><stop offset=".5" stop-color="#351348"/><stop offset="1" stop-color="#121138"/></linearGradient></defs>
+<rect width="1600" height="172" fill="url(#night)"/>
+<g transform="translate(0 0)">
+<path d="M4 0H396" stroke="#56efef" stroke-width="9"/>
+<g transform="translate(76 87) scale(.94)" fill="none" stroke="#56efef" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"><circle r="41"/><circle r="12"/><path d="M-38 -14Q0 -27 38 -14M-37 -6Q-11 0 -9 39M37 -6Q11 0 9 39M0 12V39"/></g>
+<text x="145" y="74" font-family="monospace" font-weight="700" letter-spacing="4" font-size="21" fill="#56efef">01 / DRIVE</text>
+<text x="144" y="116" font-family="Arial,Helvetica,sans-serif" font-weight="bold" font-size="36" fill="#fff">Free Roam</text>
+</g>
+<g transform="translate(400 0)">
+<path d="M4 0H396" stroke="#ffcf71" stroke-width="9"/>
+<g transform="translate(76 87) scale(.94)" fill="none" stroke="#ffcf71" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"><path d="M-36 19L-44 -20L-17 0L0 -34L17 0L44 -20L36 19ZM-34 32H34"/><circle cx="-44" cy="-26" r="4"/><circle cx="44" cy="-26" r="4"/><path d="M0 0v6"/></g>
+<text x="145" y="74" font-family="monospace" font-weight="700" letter-spacing="4" font-size="21" fill="#ffcf71">02 / TAG</text>
+<text x="144" y="116" font-family="Arial,Helvetica,sans-serif" font-weight="bold" font-size="36" fill="#fff">Crown Run</text>
+</g>
+<g transform="translate(800 0)">
+<path d="M4 0H396" stroke="#ff69ae" stroke-width="9"/>
+<g transform="translate(76 87) scale(.94)" fill="none" stroke="#ff69ae" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"><circle r="32"/><circle r="7"/><path d="M0 -44V-21M0 21V44M-44 0H-21M21 0H44"/></g>
+<text x="145" y="74" font-family="monospace" font-weight="700" letter-spacing="4" font-size="21" fill="#ff69ae">03 / FOCUS</text>
+<text x="144" y="116" font-family="Arial,Helvetica,sans-serif" font-weight="bold" font-size="36" fill="#fff">Lock Duel</text>
+</g>
+<g transform="translate(1200 0)">
+<path d="M4 0H396" stroke="#77cfff" stroke-width="9"/>
+<g transform="translate(76 87) scale(.94)" fill="none" stroke="#77cfff" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"><path d="M-45 34H45V22H-45ZM-32 22L-28 -9Q-26 -25 0 -25Q26 -25 28 -9L32 22M-13 6L-11 -7Q-11 -12 -3 -12M0 -38V-46M-42 -28L-34 -21M42 -28L34 -21M-49 0H-41M49 0H41"/></g>
+<text x="145" y="74" font-family="monospace" font-weight="700" letter-spacing="4" font-size="21" fill="#77cfff">04 / CHASE</text>
+<text x="144" y="116" font-family="Arial,Helvetica,sans-serif" font-weight="bold" font-size="36" fill="#fff">Hot Pursuit</text>
+</g>
+</svg>
